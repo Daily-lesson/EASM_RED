@@ -27,6 +27,7 @@ generic and safe to share.
 | `reference/engine.mjs` | Runnable spec of the scoring (`PLAN.md` §5–§7). |
 | `reference/demo-estate.mjs` | The synthetic estate + governance ledger + 12-week trend the console shows. |
 | `reference/summary.mjs`, `reference/build-demo.mjs` | Turn engine output into the console's data block (`npm run build:demo`; `--check` to verify). |
+| `reference/intel/` | Threat-landscape reader (`PLAN.md` §4.1, D30): fixed request gate, connector, weekly brief, calibration format, synthetic feed. |
 | `tests/engine.test.mjs` | `npm test` — pins worked-example numbers, every never/always claim, console-data sync, and no jargon on the executive view. |
 | `.github/workflows/` | `pages.yml` (publish console), `check.yml` (tests on PR). |
 | `.mcp.json`, `.claude/settings.json`, `.claude/hooks/cve-now-guard.mjs` | The public **cve.now** MCP server for sessions that look up CVEs, KEV status, EPSS or rankings while working on the design, behind a PreToolUse allowlist hook: six read operations only, no lockfile, package list or `name@version`, fails closed. Tests in `tests/cve-now-guard.test.mjs`. |

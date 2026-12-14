@@ -4,6 +4,16 @@ All notable changes to the EASM_RED design are recorded here.
 
 ## Unreleased
 
+### Design — the threat-landscape reader (2026-12-14)
+
+§4.1 gains a second enrichment input and D30 records why. `reference/intel/`
+reads public threat feeds with a fixed request table that carries no estate
+fact, drops feed free text at the connector, and builds a weekly brief from
+template sentences. A quarterly calibration file format proposes base rates
+with their sources and never applies a weight; §7 is unchanged. Everything
+runs on a synthetic feed (`tests/intel.test.mjs`); nothing here calls a live
+service.
+
 ### Tooling — a C4 model for the status map (2026-11-26)
 
 No change to the design or the engine. `docs/c4.json` describes this repo as
